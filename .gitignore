@@ -1,0 +1,6 @@
+node_modules/
+dist/
+dist-public/
+.lingua/
+work/
+generated_images/
